@@ -285,7 +285,10 @@ $appsToInstall = @(
     @{name = "Nmap"; id="Insecure.Nmap"},
 
     @{name = "Cursor"; id="Anysphere.Cursor"},
-    @{name = "qBittorrent"; id="qBittorrent.qBittorrent" }
+    @{name = "qBittorrent"; id="qBittorrent.qBittorrent" },
+    @{name = "Copilot CLI"; id="GitHub.Copilot"},
+    @{name = "Claude"; id="Anthropic.Claude"},
+    @{name = "Claude Code"; id="Anthropic.ClaudeCode"}
 );
 
 Install-WingetApps $appsToInstall
